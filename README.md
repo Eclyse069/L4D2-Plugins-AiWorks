@@ -21,6 +21,9 @@
 3. [l4d_pushdrag](./l4d_pushdrag/): Grab, drag and throw props, players, teammates, enemy special infected, Witches and map ragdolls (double-tap R). Heavily optimized and fixed edition of Pan Xiaohai's "Push And Drag" (v2.5.0): all launch-fling bugs fixed, mechanism entities protected, fall-damage protection, stagger-cancel via engine CancelStagger, spectator support, 4 languages, 52 cvars.
    > 推人拖物插件优化版（v2.5.0）：双击 R 抓取物件/玩家/特感/Witch/布娃娃，任意拖动投掷；修复原版弹飞等老 bug，支持旁观者抓取、硬直真取消、击杀归属投掷者，52 项 cvar 可调。
 
+4. [miuwiki_autoscar](./miuwiki_autoscar/): Use Mouse3 to change Full-Auto Mode when using scar. Fix no sound when you change fov. fix auto mode no recoil
+   > 按鼠标中键切换全自动Scar。修复了全自动模式下更改Fov后没枪声的问题，修复全自动没后坐力。默认参数依然是关闭了后坐力。如果是自动生成cfg的话，需要自己调。库里的cfg参数已调好。
+
 ### 服务器管理 · Server Management & Tools
 
 5. [l4d2_config_vote](./l4d2_config_vote/): Makes cvars changed through in-game votes survive map changes — a session-persistence patch for fdxx/kita's config vote plugin. Direct cvar assignments and `exec match_votes/...` configs passed by vote are replayed after every map's cfg execution; one-shot commands are never replayed. `sm_votecfg_clear` resets everything.
@@ -66,5 +69,6 @@
 | `l4d_pushdrag` | Pan Xiaohai（v1.2）| 本仓库为大幅优化/修复版（v2.5.0），原作版权归原作者 / heavily optimized & fixed edition; original copyright belongs to the original author |
 | `l4d2_config_vote` | fdxx, kita | 会话保持补丁版（v1.1），原作版权归原作者 / session-persistence patch (v1.1) |
 | `DiageticChat` | 客户端 MOD "Diagetic Chat Messages" 原作者 by andy | 由 VScript MOD 移植为服务端插件 / ported from the client-side VScript MOD |
+| `miuwiki_autoscar` | 原作者 by Miuwiki | 此修复版沿用的Harry Potter版本 |
 
 编译所依赖的第三方库（multicolors、morecolors 等 include）遵循其各自的许可证 / Third-party libraries used for compilation (multicolors, morecolors, etc.) are governed by their own licenses.
